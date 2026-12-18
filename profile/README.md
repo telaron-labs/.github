@@ -46,11 +46,29 @@ cloud. Telaron replaces that with a single fabric of lightweight gateways,
 deployed and run by an orchestrator, that connects landing zones, routes
 traffic between them and enforces network policy written as code.
 
+#### 🛡️ Stop lateral movement
+
+AI-assisted attackers move fast and sideways. Telaron's gateways already sit on
+every path between landing zones, so the fabric sees that movement and can stop it.
+
+- **Identity-aware policy:** workload identity travels with every packet across
+  clouds, and policy is enforced in eBPF at the edge. It follows the workload,
+  not its IP address.
+- **Observe:** live flows are checked against your firewall rules and ranked by
+  real exposure.
+- **Remediate:** an AI agent traces each risky rule to the infrastructure-as-code
+  that owns it and opens a pull request in your repository. You review it;
+  nothing changes behind your back.
+- **Defend:** active, proactive controls build on that foundation next.
+
+*In design. Observe-only analysis lands first, with the alpha.*
+
 - **Stage:** pre-alpha. Gateway-to-gateway transit, automated failover and
   policy delivery are working in our Google Cloud development environment.
 - **Next:** AWS landing-zone support and cross-cloud routing, then an alpha
-  with design partners.
-- **Model:** an open-source gateway with a hosted control plane.
+  with design partners, including observe-only segmentation analysis.
+- **Model:** an open-source gateway with a hosted control plane, plus
+  enterprise flow analytics and agentic remediation.
 
 ## Team
 
